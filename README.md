@@ -1,3 +1,13 @@
+<p align="center">
+  <picture>
+    <img
+      src="design/Upkeeprr.png"
+      alt="Upkeeprr Logo"
+      width="300"
+    />
+  </picture>
+</p>
+
 ## Description
 Upkeeprr helps you keep track of maintenance for the things you own: a home, a building, a vehicle, or anything else with equipment that needs regular care.
 
